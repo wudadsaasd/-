@@ -1,0 +1,10 @@
+查询账号[ Inquirer account number ],"684766433456	",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+总笔数[ Total number ],"1",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+借方发生总笔数[ Total Numbers of Debited Payments ],"1",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+借方发生总额[ Total Debit Amount of Payments ],"25.00",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+贷方发生总笔数[ Total Numbers of Credited Payments ],"0",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+贷方发生总额[ Total Credit Amount of Payments ],"0.00",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+查询时间范围[ Time Range ],20231001-20231031,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+交易类型[ Transaction Type ],业务类型[ Business type ],付款人开户行号[ Account holding bank number of payer ],付款人开户行名[ Payer account bank ],付款人账号[ Debit Account No. ],付款人名称[ Payer's Name ],收款人开户行行号[ Account holding bank number of beneficiary ],收款人开户行名[ Beneficiary account bank ],收款人账号[ Payee's Account Number ],收款人名称[ Payee's Name ],交易日期[ Transaction Date ],交易时间[ Transaction time ],交易货币[ Trade Currency ],交易金额[ Trade Amount ],交易后余额[ After-transaction balance ],起息日期[ Value Date ],汇率[ Exchange rate ],交易流水号[ Transaction reference number ],客户申请号[ Online Banking Transaction Ref.(Bank Ref.) ],客户业务编号[ Customer Transaction Ref.(Customer Ref.) ],凭证类型[ Voucher type ],凭证号码[ Voucher number ],记录标识号[ Record ID ],摘要[ Reference ],用途[ Purpose ],交易附言[ Remark ],备注[ Remarks ],预留项1[ Reserve1 ],预留项2[ Reserve2 ],预留项3[ Reserve3 ],名义付款人开户行行号[ Opening bank number of nominal payer ],名义付款人开户行名[ Opening bank name of nominal payer ],名义付款人账号[ Payment A/C No. ],名义付款人名称[ Name of nominal payer ],名义收款人开户行号[ Opening bank number of nominal payee ],名义收款人开户行名[ Opening bank name of nominal payee ],名义收款人账号[ Account number of nominal payee ],名义收款人名称[ Name of nominal payee ]
+"往账","批量收费","33618	","中国银行东莞分行营业部	","684766433456	","广东朝阳电子科技股份有限公司	","	","	","	","	","20231001	","03:07:40	","CNY	","-25.00","24,766.58","20231001	","         1.000000","977741979761	","	","	","	","	","977741979999999761999999761	","对公账户维护费	","	","	","上月累计欠费：CNY0.00/当月应收金额：CNY25.00/优惠金额：CNY0.00	","	","	","	","	","	","	","	","	","	","	","	"
+
